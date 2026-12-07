@@ -1,50 +1,45 @@
 {
-  "generated_at": "2026-12-06T03:40:13Z",
+  "generated_at": "2026-12-07T03:58:18Z",
   "username": "StanleeO",
   "all_time": {
     "total_seconds": 28864805.746935,
     "human_readable": "8,018 hrs"
   },
   "last_7_days": {
-    "total_seconds": 47089.38225,
-    "human_readable_total": "13 hrs 4 mins",
-    "daily_average_seconds": 7848.0,
-    "daily_average_human": "2 hrs 10 mins",
+    "total_seconds": 43106.33225,
+    "human_readable_total": "11 hrs 58 mins",
+    "daily_average_seconds": 7184.0,
+    "daily_average_human": "1 hr 59 mins",
     "languages": [
       {
         "name": "Markdown",
-        "percent": 45.35,
-        "human_readable": "6 hrs 48 mins"
+        "percent": 40.47,
+        "human_readable": "5 hrs 59 mins"
       },
       {
         "name": "Dart",
-        "percent": 25.6,
+        "percent": 25.94,
         "human_readable": "3 hrs 50 mins"
       },
       {
         "name": "Other",
-        "percent": 12.82,
-        "human_readable": "1 hr 55 mins"
+        "percent": 19.16,
+        "human_readable": "2 hrs 50 mins"
       },
       {
         "name": "Text",
-        "percent": 7.43,
+        "percent": 7.52,
         "human_readable": "1 hr 6 mins"
       },
       {
         "name": "Diff",
-        "percent": 3.93,
+        "percent": 3.99,
         "human_readable": "35 mins"
       },
       {
         "name": "Python",
-        "percent": 3.01,
-        "human_readable": "27 mins"
-      },
-      {
-        "name": "Bash",
-        "percent": 0.96,
-        "human_readable": "8 mins"
+        "percent": 1.92,
+        "human_readable": "17 mins"
       },
       {
         "name": "JSON",
@@ -60,27 +55,32 @@
         "name": "JavaScript",
         "percent": 0.12,
         "human_readable": "1 min"
+      },
+      {
+        "name": "XML",
+        "percent": 0.1,
+        "human_readable": "0 secs"
       }
     ],
     "editors": [
       {
         "name": "Claude Code",
-        "percent": 81.81,
-        "human_readable": "12 hrs 16 mins"
+        "percent": 75.88,
+        "human_readable": "11 hrs 14 mins"
       },
       {
         "name": "VS Code",
-        "percent": 8.15,
-        "human_readable": "1 hr 13 mins"
+        "percent": 13.95,
+        "human_readable": "2 hrs 3 mins"
       },
       {
         "name": "Opencode Cli",
-        "percent": 7.87,
+        "percent": 7.97,
         "human_readable": "1 hr 10 mins"
       },
       {
         "name": "OpenCode",
-        "percent": 2.09,
+        "percent": 2.11,
         "human_readable": "18 mins"
       },
       {
@@ -93,91 +93,91 @@
       {
         "name": "Mac",
         "percent": 100.0,
-        "human_readable": "15 hrs"
+        "human_readable": "14 hrs 48 mins"
       }
     ]
   },
   "last_30_days": {
-    "total_seconds": 194784.932684,
-    "human_readable_total": "54 hrs 6 mins",
-    "daily_average_seconds": 8116.0,
-    "daily_average_human": "2 hrs 15 mins",
+    "total_seconds": 185290.768684,
+    "human_readable_total": "51 hrs 28 mins",
+    "daily_average_seconds": 8056.0,
+    "daily_average_human": "2 hrs 14 mins",
     "languages": [
       {
         "name": "Markdown",
-        "percent": 40.72,
-        "human_readable": "25 hrs 4 mins"
+        "percent": 40.65,
+        "human_readable": "23 hrs 57 mins"
       },
       {
         "name": "Python",
-        "percent": 17.04,
-        "human_readable": "10 hrs 29 mins"
+        "percent": 17.0,
+        "human_readable": "10 hrs 1 min"
       },
       {
         "name": "Other",
-        "percent": 12.13,
+        "percent": 12.65,
         "human_readable": "7 hrs 27 mins"
       },
       {
         "name": "TypeScript",
-        "percent": 8.48,
-        "human_readable": "5 hrs 13 mins"
+        "percent": 8.6,
+        "human_readable": "5 hrs 4 mins"
       },
       {
         "name": "Dart",
-        "percent": 6.71,
+        "percent": 7.01,
         "human_readable": "4 hrs 7 mins"
       },
       {
         "name": "Bash",
-        "percent": 4.7,
-        "human_readable": "2 hrs 53 mins"
+        "percent": 4.18,
+        "human_readable": "2 hrs 27 mins"
       },
       {
         "name": "Text",
-        "percent": 3.66,
-        "human_readable": "2 hrs 15 mins"
+        "percent": 3.68,
+        "human_readable": "2 hrs 10 mins"
       },
       {
         "name": "YAML",
-        "percent": 1.99,
-        "human_readable": "1 hr 13 mins"
+        "percent": 2.0,
+        "human_readable": "1 hr 10 mins"
       },
       {
         "name": "Diff",
-        "percent": 1.45,
+        "percent": 1.51,
         "human_readable": "53 mins"
       },
       {
         "name": "JavaScript",
-        "percent": 1.31,
+        "percent": 1.37,
         "human_readable": "48 mins"
       }
     ],
     "editors": [
       {
         "name": "Claude Code",
-        "percent": 88.5,
-        "human_readable": "54 hrs 29 mins"
+        "percent": 88.37,
+        "human_readable": "52 hrs 4 mins"
       },
       {
         "name": "VS Code",
-        "percent": 9.0,
-        "human_readable": "5 hrs 32 mins"
+        "percent": 9.02,
+        "human_readable": "5 hrs 19 mins"
       },
       {
         "name": "Opencode Cli",
-        "percent": 1.92,
+        "percent": 2.0,
         "human_readable": "1 hr 10 mins"
       },
       {
         "name": "OpenCode",
-        "percent": 0.51,
+        "percent": 0.53,
         "human_readable": "18 mins"
       },
       {
         "name": "Antigravity CLI",
-        "percent": 0.07,
+        "percent": 0.08,
         "human_readable": "2 mins"
       }
     ],
@@ -185,7 +185,7 @@
       {
         "name": "Mac",
         "percent": 100.0,
-        "human_readable": "61 hrs 34 mins"
+        "human_readable": "58 hrs 55 mins"
       }
     ]
   }
