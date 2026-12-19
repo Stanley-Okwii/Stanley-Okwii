@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-18T01:55:07Z",
+  "generated_at": "2026-12-19T01:52:03Z",
   "login": "Stanley-Okwii",
   "url": "https://github.com/Stanley-Okwii",
   "created_at": "2017-06-01T13:21:14Z",
   "public_repos": 13,
-  "private_repos": 16,
+  "private_repos": 18,
   "total_stars": 2,
   "contributions_past_year": {
     "commits": 95,
-    "total": 2027
+    "total": 2049
   },
-  "contributions_all_time": 7276,
+  "contributions_all_time": 7298,
   "contributions_weekly": [
     {
       "week_start": "2025-12-14",
@@ -186,7 +186,7 @@
     },
     {
       "week_start": "2026-10-11",
-      "count": 44
+      "count": 50
     },
     {
       "week_start": "2026-10-18",
@@ -214,61 +214,61 @@
     },
     {
       "week_start": "2026-11-29",
-      "count": 59
+      "count": 57
     },
     {
       "week_start": "2026-12-06",
-      "count": 58
+      "count": 57
     },
     {
       "week_start": "2026-12-13",
-      "count": 25
+      "count": 44
     }
   ],
-  "active_days_past_year": 276,
+  "active_days_past_year": 277,
   "longest_streak_past_year": 20,
   "totals": {
     "commits": 95,
     "prs": 336,
-    "issues": 206,
+    "issues": 207,
     "stars": 2
   },
   "top_languages": [
     {
-      "name": "Shell",
-      "size": 197508,
-      "color": "#89e051",
-      "percent": 31.29
+      "name": "Python",
+      "size": 5472910,
+      "color": "#3572A5",
+      "percent": 90.32
     },
     {
-      "name": "Python",
-      "size": 155554,
-      "color": "#3572A5",
-      "percent": 24.64
+      "name": "Shell",
+      "size": 233462,
+      "color": "#89e051",
+      "percent": 3.85
     },
     {
       "name": "JavaScript",
-      "size": 114514,
+      "size": 142624,
       "color": "#f1e05a",
-      "percent": 18.14
+      "percent": 2.35
     },
     {
       "name": "TypeScript",
       "size": 82077,
       "color": "#3178c6",
-      "percent": 13.0
+      "percent": 1.35
+    },
+    {
+      "name": "HTML",
+      "size": 63295,
+      "color": "#e34c26",
+      "percent": 1.04
     },
     {
       "name": "Jupyter Notebook",
       "size": 52182,
       "color": "#DA5B0B",
-      "percent": 8.27
-    },
-    {
-      "name": "HTML",
-      "size": 16613,
-      "color": "#e34c26",
-      "percent": 2.63
+      "percent": 0.86
     }
   ]
 }

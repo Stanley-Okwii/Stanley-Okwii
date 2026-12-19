@@ -1,173 +1,173 @@
 {
-  "generated_at": "2026-12-18T01:55:01Z",
+  "generated_at": "2026-12-19T01:51:57Z",
   "username": "StanleeO",
   "all_time": {
-    "total_seconds": 28926555.472935,
-    "human_readable": "8,035 hrs 9 mins"
+    "total_seconds": 28927559.427935,
+    "human_readable": "8,035 hrs 25 mins"
   },
   "last_7_days": {
-    "total_seconds": 49215.959,
-    "human_readable_total": "13 hrs 40 mins",
-    "daily_average_seconds": 8203.0,
-    "daily_average_human": "2 hrs 16 mins",
+    "total_seconds": 35633.601,
+    "human_readable_total": "9 hrs 53 mins",
+    "daily_average_seconds": 5939.0,
+    "daily_average_human": "1 hr 38 mins",
     "languages": [
       {
         "name": "Markdown",
-        "percent": 33.17,
-        "human_readable": "5 hrs 34 mins"
-      },
-      {
-        "name": "Python",
-        "percent": 27.8,
-        "human_readable": "4 hrs 40 mins"
+        "percent": 34.18,
+        "human_readable": "4 hrs 25 mins"
       },
       {
         "name": "Other",
-        "percent": 18.75,
-        "human_readable": "3 hrs 9 mins"
+        "percent": 23.45,
+        "human_readable": "3 hrs 1 min"
+      },
+      {
+        "name": "Python",
+        "percent": 19.41,
+        "human_readable": "2 hrs 30 mins"
       },
       {
         "name": "JSON",
-        "percent": 8.34,
-        "human_readable": "1 hr 24 mins"
-      },
-      {
-        "name": "Text",
-        "percent": 2.69,
-        "human_readable": "27 mins"
+        "percent": 10.67,
+        "human_readable": "1 hr 22 mins"
       },
       {
         "name": "YAML",
-        "percent": 2.67,
+        "percent": 3.47,
         "human_readable": "26 mins"
       },
       {
         "name": "Dart",
-        "percent": 2.46,
-        "human_readable": "24 mins"
+        "percent": 3.0,
+        "human_readable": "23 mins"
+      },
+      {
+        "name": "Text",
+        "percent": 2.99,
+        "human_readable": "23 mins"
       },
       {
         "name": "TypeScript",
-        "percent": 1.75,
-        "human_readable": "17 mins"
+        "percent": 1.73,
+        "human_readable": "13 mins"
       },
       {
         "name": "JavaScript",
-        "percent": 1.68,
-        "human_readable": "16 mins"
+        "percent": 0.55,
+        "human_readable": "4 mins"
       },
       {
         "name": "Bash",
-        "percent": 0.39,
+        "percent": 0.51,
         "human_readable": "3 mins"
       }
     ],
     "editors": [
       {
         "name": "Claude Code",
-        "percent": 69.54,
-        "human_readable": "11 hrs 42 mins"
+        "percent": 67.79,
+        "human_readable": "8 hrs 45 mins"
       },
       {
         "name": "Codex Vscode",
-        "percent": 15.33,
-        "human_readable": "2 hrs 34 mins"
+        "percent": 21.62,
+        "human_readable": "2 hrs 47 mins"
       },
       {
         "name": "VS Code",
-        "percent": 15.13,
-        "human_readable": "2 hrs 32 mins"
+        "percent": 10.59,
+        "human_readable": "1 hr 22 mins"
       }
     ],
     "operating_systems": [
       {
         "name": "Mac",
         "percent": 100.0,
-        "human_readable": "16 hrs 49 mins"
+        "human_readable": "12 hrs 55 mins"
       }
     ]
   },
   "last_30_days": {
-    "total_seconds": 214686.64325,
-    "human_readable_total": "59 hrs 38 mins",
-    "daily_average_seconds": 8945.0,
-    "daily_average_human": "2 hrs 29 mins",
+    "total_seconds": 207721.79825,
+    "human_readable_total": "57 hrs 42 mins",
+    "daily_average_seconds": 8655.0,
+    "daily_average_human": "2 hrs 24 mins",
     "languages": [
       {
         "name": "Markdown",
-        "percent": 41.67,
-        "human_readable": "30 hrs 41 mins"
+        "percent": 41.92,
+        "human_readable": "30 hrs 8 mins"
       },
       {
         "name": "Other",
-        "percent": 19.03,
-        "human_readable": "14 hrs 1 min"
+        "percent": 19.76,
+        "human_readable": "14 hrs 12 mins"
       },
       {
         "name": "Python",
-        "percent": 17.42,
-        "human_readable": "12 hrs 49 mins"
+        "percent": 16.74,
+        "human_readable": "12 hrs 2 mins"
       },
       {
         "name": "Dart",
-        "percent": 9.76,
+        "percent": 9.99,
         "human_readable": "7 hrs 11 mins"
       },
       {
-        "name": "Text",
-        "percent": 3.24,
-        "human_readable": "2 hrs 23 mins"
-      },
-      {
         "name": "Bash",
-        "percent": 3.21,
+        "percent": 3.28,
         "human_readable": "2 hrs 21 mins"
       },
       {
+        "name": "Text",
+        "percent": 2.51,
+        "human_readable": "1 hr 48 mins"
+      },
+      {
         "name": "JSON",
-        "percent": 2.33,
+        "percent": 2.38,
         "human_readable": "1 hr 42 mins"
       },
       {
         "name": "Diff",
-        "percent": 1.09,
-        "human_readable": "48 mins"
+        "percent": 1.11,
+        "human_readable": "47 mins"
       },
       {
         "name": "TypeScript",
-        "percent": 0.62,
+        "percent": 0.64,
         "human_readable": "27 mins"
       },
       {
         "name": "YAML",
-        "percent": 0.57,
+        "percent": 0.59,
         "human_readable": "25 mins"
       }
     ],
     "editors": [
       {
         "name": "Claude Code",
-        "percent": 82.92,
-        "human_readable": "61 hrs 4 mins"
+        "percent": 82.22,
+        "human_readable": "59 hrs 7 mins"
       },
       {
         "name": "VS Code",
-        "percent": 8.15,
+        "percent": 8.35,
         "human_readable": "6 hrs"
       },
       {
         "name": "Codex Vscode",
-        "percent": 6.94,
-        "human_readable": "5 hrs 6 mins"
+        "percent": 7.41,
+        "human_readable": "5 hrs 19 mins"
       },
       {
         "name": "Opencode Cli",
-        "percent": 1.53,
+        "percent": 1.57,
         "human_readable": "1 hr 7 mins"
       },
       {
         "name": "OpenCode",
-        "percent": 0.43,
+        "percent": 0.45,
         "human_readable": "19 mins"
       }
     ],
@@ -175,7 +175,7 @@
       {
         "name": "Mac",
         "percent": 100.0,
-        "human_readable": "73 hrs 39 mins"
+        "human_readable": "71 hrs 54 mins"
       }
     ]
   }
