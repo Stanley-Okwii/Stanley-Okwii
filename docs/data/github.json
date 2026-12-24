@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T03:03:03Z",
+  "generated_at": "2026-12-24T03:00:00Z",
   "login": "Stanley-Okwii",
   "url": "https://github.com/Stanley-Okwii",
   "created_at": "2017-06-01T13:21:14Z",
@@ -8,9 +8,9 @@
   "total_stars": 2,
   "contributions_past_year": {
     "commits": 95,
-    "total": 2092
+    "total": 2209
   },
-  "contributions_all_time": 7352,
+  "contributions_all_time": 7469,
   "contributions_weekly": [
     {
       "week_start": "2025-12-21",
@@ -198,11 +198,11 @@
     },
     {
       "week_start": "2026-11-08",
-      "count": 37
+      "count": 40
     },
     {
       "week_start": "2026-11-15",
-      "count": 21
+      "count": 34
     },
     {
       "week_start": "2026-11-22",
@@ -218,57 +218,57 @@
     },
     {
       "week_start": "2026-12-13",
-      "count": 47
+      "count": 61
     },
     {
       "week_start": "2026-12-20",
-      "count": 50
+      "count": 137
     }
   ],
-  "active_days_past_year": 278,
+  "active_days_past_year": 279,
   "longest_streak_past_year": 20,
   "totals": {
     "commits": 95,
-    "prs": 348,
+    "prs": 352,
     "issues": 217,
     "stars": 2
   },
   "top_languages": [
     {
       "name": "Python",
-      "size": 5601317,
+      "size": 1174515,
       "color": "#3572A5",
-      "percent": 90.18
+      "percent": 68.61
     },
     {
       "name": "Shell",
-      "size": 256695,
+      "size": 259300,
       "color": "#89e051",
-      "percent": 4.13
+      "percent": 15.15
     },
     {
       "name": "JavaScript",
-      "size": 142624,
+      "size": 114514,
       "color": "#f1e05a",
-      "percent": 2.3
+      "percent": 6.69
     },
     {
       "name": "TypeScript",
       "size": 82077,
       "color": "#3178c6",
-      "percent": 1.32
-    },
-    {
-      "name": "HTML",
-      "size": 63295,
-      "color": "#e34c26",
-      "percent": 1.02
+      "percent": 4.79
     },
     {
       "name": "Jupyter Notebook",
       "size": 52182,
       "color": "#DA5B0B",
-      "percent": 0.84
+      "percent": 3.05
+    },
+    {
+      "name": "HTML",
+      "size": 16613,
+      "color": "#e34c26",
+      "percent": 0.97
     }
   ]
 }
