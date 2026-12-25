@@ -1,104 +1,104 @@
 {
-  "generated_at": "2026-12-24T02:59:55Z",
+  "generated_at": "2026-12-25T02:52:50Z",
   "username": "StanleeO",
   "all_time": {
-    "total_seconds": 28975134.902935,
-    "human_readable": "8,048 hrs 38 mins"
+    "total_seconds": 29038047.644233,
+    "human_readable": "8,066 hrs 7 mins"
   },
   "last_7_days": {
-    "total_seconds": 73415.541427,
-    "human_readable_total": "20 hrs 23 mins",
-    "daily_average_seconds": 10488.0,
-    "daily_average_human": "2 hrs 54 mins",
+    "total_seconds": 119403.244445,
+    "human_readable_total": "33 hrs 10 mins",
+    "daily_average_seconds": 17058.0,
+    "daily_average_human": "4 hrs 44 mins",
     "languages": [
       {
         "name": "Markdown",
-        "percent": 34.5,
-        "human_readable": "9 hrs"
-      },
-      {
-        "name": "Other",
-        "percent": 21.93,
-        "human_readable": "5 hrs 43 mins"
+        "percent": 48.08,
+        "human_readable": "18 hrs 26 mins"
       },
       {
         "name": "Python",
-        "percent": 19.97,
-        "human_readable": "5 hrs 12 mins"
+        "percent": 21.49,
+        "human_readable": "8 hrs 14 mins"
       },
       {
-        "name": "JSON",
-        "percent": 9.03,
-        "human_readable": "2 hrs 21 mins"
+        "name": "Other",
+        "percent": 13.49,
+        "human_readable": "5 hrs 10 mins"
       },
       {
         "name": "TypeScript",
-        "percent": 3.69,
-        "human_readable": "57 mins"
-      },
-      {
-        "name": "Text",
-        "percent": 3.43,
-        "human_readable": "53 mins"
-      },
-      {
-        "name": "Git",
-        "percent": 2.96,
-        "human_readable": "46 mins"
+        "percent": 3.89,
+        "human_readable": "1 hr 29 mins"
       },
       {
         "name": "Dart",
+        "percent": 2.99,
+        "human_readable": "1 hr 8 mins"
+      },
+      {
+        "name": "Text",
+        "percent": 2.87,
+        "human_readable": "1 hr 6 mins"
+      },
+      {
+        "name": "JSON",
         "percent": 2.58,
-        "human_readable": "40 mins"
+        "human_readable": "59 mins"
+      },
+      {
+        "name": "Git",
+        "percent": 2.01,
+        "human_readable": "46 mins"
       },
       {
         "name": "JavaScript",
-        "percent": 0.99,
-        "human_readable": "15 mins"
+        "percent": 1.12,
+        "human_readable": "25 mins"
       },
       {
         "name": "Bash",
-        "percent": 0.7,
-        "human_readable": "10 mins"
+        "percent": 1.08,
+        "human_readable": "24 mins"
       }
     ],
     "editors": [
       {
         "name": "Claude Code",
-        "percent": 82.29,
-        "human_readable": "21 hrs 29 mins"
-      },
-      {
-        "name": "Codex Vscode",
-        "percent": 5.95,
-        "human_readable": "1 hr 33 mins"
-      },
-      {
-        "name": "Hermes",
-        "percent": 4.81,
-        "human_readable": "1 hr 15 mins"
-      },
-      {
-        "name": "VS Code",
-        "percent": 4.22,
-        "human_readable": "1 hr 6 mins"
+        "percent": 49.93,
+        "human_readable": "19 hrs 8 mins"
       },
       {
         "name": "Opencode Cli",
-        "percent": 1.7,
-        "human_readable": "26 mins"
+        "percent": 23.04,
+        "human_readable": "8 hrs 49 mins"
+      },
+      {
+        "name": "Hermes",
+        "percent": 20.43,
+        "human_readable": "7 hrs 50 mins"
+      },
+      {
+        "name": "VS Code",
+        "percent": 2.88,
+        "human_readable": "1 hr 6 mins"
+      },
+      {
+        "name": "Codex Vscode",
+        "percent": 1.46,
+        "human_readable": "33 mins"
       }
     ],
     "operating_systems": [
       {
         "name": "Linux",
-        "percent": 53.68,
-        "human_readable": "14 hrs 1 min"
+        "percent": 82.03,
+        "human_readable": "31 hrs 26 mins"
       },
       {
         "name": "Mac",
-        "percent": 46.32,
-        "human_readable": "12 hrs 6 mins"
+        "percent": 17.97,
+        "human_readable": "6 hrs 53 mins"
       }
     ]
   },
